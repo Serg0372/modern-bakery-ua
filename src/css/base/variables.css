@@ -5,19 +5,15 @@
     --color-accent-dark: #465929;
     --color-input-text: #a18268;
     --color-input-border: #cfcfbc;
-    ;
-
 
     --primary-font: "Manrope", sans-serif;
     --second-font: "Inter", sans-serif;
-
 
     --fw-light: 300;
     --fw-regular: 400;
     --fw-medium: 500;
     --fw-semibold: 600;
     --fw-extrabold: 800;
-
 
     /* Font Sizes */
     --fs-xs: 12px;
