@@ -1,30 +1,73 @@
-🥐 Проєкт "Сучасна Пекарня" (Modern Bakery) 
-Адаптивний лендінг для локальної пекарні, побудований з використанням сучасних методик верстки. 
+# Сучасна пекарня (Modern Bakery)
 
-Проєкт являє собою сучасний лендінг для пекарні, розроблений за принципами Responsive Design та Mobile First.
+Адаптивний лендінг для локальної пекарні, розроблений за принципами Mobile First із модульною структурою HTML-паршалів і CSS-файлів.
 
-🎯 Ключові цілі Реалізація Mobile First архітектури для ідеального відображення на смартфонах.
+**Live Demo:** [https://serg0372.github.io/modern-bakery-ua/](https://serg0372.github.io/modern-bakery-ua/)  
+**Figma:** [Макет «Сучасна пекарня»](https://www.figma.com/design/fUTZwjyh8159skmzuYHpYj/%D0%A1%D1%83%D1%87%D0%B0%D1%81%D0%BD%D0%B0-%D0%BF%D0%B5%D0%BA%D0%B0%D1%80%D0%BD%D1%8F--Copy-?t=4mJjVETcriGRliny-0)
 
-Глибоке опрацювання типографіки та декоративних елементів за допомогою CSS variables.
+## PageSpeed Insights
 
-Створення інтерактивної взаємодії (модальні вікна замовлення, плавний скрол).
+| Метрика | Мобільний | Комп'ютер |
+| :--- | :---: | :---: |
+| Ефективність | 95 | 96 |
+| Доступність | 96 | 96 |
+| Оптимальні методи | 100 | 100 |
+| SEO | 100 | 100 |
+| Агентний вебперегляд | 2/2 | 2/2 |
 
-🛠 Технологічний стек HTML5: Повністю семантична розмітка для кращого SEO та доступності.
+## Стек
 
-CSS3:  Flexbox, змінні (CSS variables), calc(), clamp().
+- **HTML5** — семантична розмітка, модульні HTML-паршали, ARIA-атрибути
+- **CSS3** — Mobile First, Flexbox, CSS Custom Properties (`:root`), `calc()`, `clamp()`, `@media`
+- **Vite** — збірка активів у `dist/` та локальна розробка
+- **Графіка** — `srcset` (`1x`, `2x`) для Retina-дисплеїв, SVG-іконки
 
-Responsive: Mobile First підхід, медіазапити (@media).
+## Особливості реалізації
 
-Vite: Оптимізована збірка активів та швидка розробка.
+- Секції: Hero, Advantages, Traditions, Chefs, Formats, Contacts, Footer.
+- Інтерактивність і UX: модальні вікна замовлення, кнопка прокрутки вгору, мобільне меню.
+- Адаптивна типографіка й відносні одиниці (`rem`, `em`, `%`, `vh`/`vw`) без горизонтального скролу.
 
-🚀 Технічні особливості Retina Display Support: Використання дескрипторів щільності пікселів (1x,
-2x) у атрибутах srcset для ідеальної чіткості фотографій продукції.
+## Структура проєкту
 
-Fluid Layout: "Гумова" верстка, що базується на відносних одиницях виміру (rem, em, %, vh/vw), що
-запобігає появі горизонтального скролу на будь-яких гаджетах.
-
-SVG Graphics: Використання векторної графіки для іконок та логотипів для забезпечення їх якості при
-масштабуванні.
-
-📐 Дизайн Макет у Figma:
-figma.com/design/fUTZwjyh8159skmzuYHpYj/Сучасня-пекарня--Copy-?t=4mJjVETcriGRliny-0
+```text
+├── public/
+├── src/
+│   ├── css/
+│   │   ├── base/
+│   │   │   ├── base.css
+│   │   │   ├── fonts.css
+│   │   │   ├── reset.css
+│   │   │   └── variables.css
+│   │   ├── components/
+│   │   │   ├── animations.css
+│   │   │   ├── buttons.css
+│   │   │   ├── icons.css
+│   │   │   ├── mobile-menu.css
+│   │   │   └── modal.css
+│   │   ├── layout/
+│   │   │   ├── footer.css
+│   │   │   └── header.css
+│   │   ├── sections/
+│   │   │   ├── advantages-section.css
+│   │   │   ├── chefs-section.css
+│   │   │   ├── contacts-section.css
+│   │   │   ├── formats-section.css
+│   │   │   ├── hero-section.css
+│   │   │   └── traditions-section.css
+│   │   └── styles.css
+│   ├── img/
+│   ├── js/
+│   ├── partials/
+│   │   ├── advantages-section.html
+│   │   ├── button-scroll.html
+│   │   ├── chefs-section.html
+│   │   ├── contacts-section.html
+│   │   ├── footer.html
+│   │   ├── formats-section.html
+│   │   ├── header.html
+│   │   ├── mobile-menu.html
+│   │   └── modal.html
+│   └── main.js
+├── index.html
+└── README.md
