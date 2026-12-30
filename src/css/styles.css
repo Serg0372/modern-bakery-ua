@@ -1,3 +1,5 @@
+@import "modern-normalize/modern-normalize.css";
+
 /* base styles */
 @import url('./base/variables.css');
 @import url('./base/reset.css');

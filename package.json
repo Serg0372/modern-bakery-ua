@@ -9,7 +9,7 @@
     "preview": "vite preview",
     "predeploy": "npm run build",
     "deploy": "gh-pages -d dist"
-    },
+  },
   "devDependencies": {
     "gh-pages": "^6.3.0",
     "glob": "^11.0.0",
@@ -19,6 +19,7 @@
   },
   "license": "ISC",
   "dependencies": {
+    "modern-normalize": "^3.0.1",
     "vite-plugin-full-reload": "^1.2.0",
     "vite-plugin-html-inject": "^1.1.2"
   }
